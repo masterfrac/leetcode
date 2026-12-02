@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/masterfrac/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/masterfrac/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0457-circular-array-loop](https://github.com/masterfrac/leetcode/tree/master/0457-circular-array-loop) |
+| [0485-max-consecutive-ones](https://github.com/masterfrac/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/masterfrac/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0561-array-partition](https://github.com/masterfrac/leetcode/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/masterfrac/leetcode/tree/master/0566-reshape-the-matrix) |
