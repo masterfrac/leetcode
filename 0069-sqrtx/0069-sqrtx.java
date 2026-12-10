@@ -1,26 +1,19 @@
 class Solution {
     public int mySqrt(int x) {
-
-        long left = 0;
-        long right = x;
-        long ans = 0;
-
-        while (left <= right) {
-
-            long mid = left + (right - left) / 2;
-
-            if (mid * mid == x) {
-                return (int) mid;
+        int low=1;
+        int high=x;
+        if(x==0) return 0;
+        while(low<=high){
+            int mid=low+(high-low)/2;
+            if(mid==x/mid){
+                return mid;
             }
-
-            if (mid * mid < x) {
-                ans = mid;
-                left = mid + 1;
-            } else {
-                right = mid - 1;
+            else if(mid<x/mid){
+                low=mid+1;
+            }else{
+                high=mid-1;
             }
         }
-
-        return (int) ans;
+        return high;
     }
 }
