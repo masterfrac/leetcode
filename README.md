@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/masterfrac/leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/masterfrac/leetcode/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/masterfrac/leetcode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/masterfrac/leetcode/tree/master/0441-arranging-coins) |
 ## Matrix
 |  |
 | ------- |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/masterfrac/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/masterfrac/leetcode/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/masterfrac/leetcode/tree/master/0410-split-array-largest-sum) |
+| [0441-arranging-coins](https://github.com/masterfrac/leetcode/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/masterfrac/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/masterfrac/leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/masterfrac/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
