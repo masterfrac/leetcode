@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1470-shuffle-the-array](https://github.com/masterfrac/leetcode/tree/master/1470-shuffle-the-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/masterfrac/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/masterfrac/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
 ## Math
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/masterfrac/leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/masterfrac/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
 ## String
 |  |
