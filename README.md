@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/masterfrac/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/masterfrac/leetcode/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/masterfrac/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
 ## Stack
 |  |
 | ------- |
@@ -280,4 +281,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/masterfrac/leetcode/tree/master/0175-combine-two-tables) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
