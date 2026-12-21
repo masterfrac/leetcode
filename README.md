@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/masterfrac/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/masterfrac/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/masterfrac/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/masterfrac/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/masterfrac/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/masterfrac/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/masterfrac/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/masterfrac/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/masterfrac/leetcode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/masterfrac/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/masterfrac/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/masterfrac/leetcode/tree/master/0766-toeplitz-matrix) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/masterfrac/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/masterfrac/leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/masterfrac/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0678-valid-parenthesis-string](https://github.com/masterfrac/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/masterfrac/leetcode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -233,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/masterfrac/leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/masterfrac/leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/masterfrac/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
