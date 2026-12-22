@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1470-shuffle-the-array](https://github.com/masterfrac/leetcode/tree/master/1470-shuffle-the-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/masterfrac/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1528-shuffle-string](https://github.com/masterfrac/leetcode/tree/master/1528-shuffle-string) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/masterfrac/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0678-valid-parenthesis-string](https://github.com/masterfrac/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
+| [1528-shuffle-string](https://github.com/masterfrac/leetcode/tree/master/1528-shuffle-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
