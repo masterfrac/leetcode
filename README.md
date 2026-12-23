@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
 | [1528-shuffle-string](https://github.com/masterfrac/leetcode/tree/master/1528-shuffle-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3340-check-balanced-string](https://github.com/masterfrac/leetcode/tree/master/3340-check-balanced-string) |
 | [3794-reverse-string-prefix](https://github.com/masterfrac/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Stack
 |  |
