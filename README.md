@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/masterfrac/leetcode/tree/master/0796-rotate-string) |
 | [1528-shuffle-string](https://github.com/masterfrac/leetcode/tree/master/1528-shuffle-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3794-reverse-string-prefix](https://github.com/masterfrac/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Stack
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/masterfrac/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/masterfrac/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3794-reverse-string-prefix](https://github.com/masterfrac/leetcode/tree/master/3794-reverse-string-prefix) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
