@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/masterfrac/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1975-maximum-matrix-sum](https://github.com/masterfrac/leetcode/tree/master/1975-maximum-matrix-sum) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/masterfrac/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
 ## Math
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/masterfrac/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [1975-maximum-matrix-sum](https://github.com/masterfrac/leetcode/tree/master/1975-maximum-matrix-sum) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
 ## String
 |  |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/masterfrac/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0561-array-partition](https://github.com/masterfrac/leetcode/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/masterfrac/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [1975-maximum-matrix-sum](https://github.com/masterfrac/leetcode/tree/master/1975-maximum-matrix-sum) |
 ## Linked List
 |  |
 | ------- |
