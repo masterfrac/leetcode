@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/masterfrac/leetcode/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/masterfrac/leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/masterfrac/leetcode/tree/master/0441-arranging-coins) |
+| [3894-traffic-signal-color](https://github.com/masterfrac/leetcode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3340-check-balanced-string](https://github.com/masterfrac/leetcode/tree/master/3340-check-balanced-string) |
 | [3794-reverse-string-prefix](https://github.com/masterfrac/leetcode/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/masterfrac/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/masterfrac/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/masterfrac/leetcode/tree/master/0867-transpose-matrix) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
+| [3894-traffic-signal-color](https://github.com/masterfrac/leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
