@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1582-special-positions-in-a-binary-matrix](https://github.com/masterfrac/leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1975-maximum-matrix-sum](https://github.com/masterfrac/leetcode/tree/master/1975-maximum-matrix-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masterfrac/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/masterfrac/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/masterfrac/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2679-sum-in-a-matrix](https://github.com/masterfrac/leetcode/tree/master/2679-sum-in-a-matrix) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/masterfrac/leetcode/tree/master/1528-shuffle-string) |
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/masterfrac/leetcode/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/masterfrac/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masterfrac/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3340-check-balanced-string](https://github.com/masterfrac/leetcode/tree/master/3340-check-balanced-string) |
 | [3794-reverse-string-prefix](https://github.com/masterfrac/leetcode/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/masterfrac/leetcode/tree/master/3894-traffic-signal-color) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/masterfrac/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/masterfrac/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0457-circular-array-loop](https://github.com/masterfrac/leetcode/tree/master/0457-circular-array-loop) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masterfrac/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -248,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/masterfrac/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0561-array-partition](https://github.com/masterfrac/leetcode/tree/master/0561-array-partition) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/masterfrac/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/masterfrac/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Tree
 |  |
