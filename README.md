@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/masterfrac/leetcode/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/masterfrac/leetcode/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/masterfrac/leetcode/tree/master/0242-valid-anagram) |
+| [0443-string-compression](https://github.com/masterfrac/leetcode/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/masterfrac/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/masterfrac/leetcode/tree/master/0541-reverse-string-ii) |
 | [0678-valid-parenthesis-string](https://github.com/masterfrac/leetcode/tree/master/0678-valid-parenthesis-string) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/masterfrac/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/masterfrac/leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/masterfrac/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0443-string-compression](https://github.com/masterfrac/leetcode/tree/master/0443-string-compression) |
 | [0457-circular-array-loop](https://github.com/masterfrac/leetcode/tree/master/0457-circular-array-loop) |
 | [0541-reverse-string-ii](https://github.com/masterfrac/leetcode/tree/master/0541-reverse-string-ii) |
 | [0905-sort-array-by-parity](https://github.com/masterfrac/leetcode/tree/master/0905-sort-array-by-parity) |
